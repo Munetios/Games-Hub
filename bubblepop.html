@@ -11,7 +11,7 @@
     />
     <style>
       * {
-        font-family: "Google Sans Flex", system-ui, sans-serif;
+        font-family: "Munetios UI v4 Font", system-ui, sans-serif;
       }
       body {
         background: linear-gradient(135deg, #005c97 0%, #363795 100%);
@@ -68,6 +68,7 @@
         }
       }
     </style>
+    <link rel="stylesheet" href="games-ui-v4.css">
   </head>
   <body>
     <div class="liquid-glass p-6 max-w-md w-full text-center">
@@ -195,7 +196,7 @@
         ctx.shadowBlur = 0;
         // Points text
         ctx.fillStyle = "rgba(255,255,255,0.9)";
-        ctx.font = `bold ${Math.round(b.r * 0.7)}px sans-serif`;
+        ctx.font = `bold ${Math.round(b.r * 0.7)}px 'Munetios UI v4 Font', sans-serif`;
         ctx.textAlign = "center";
         ctx.textBaseline = "middle";
         ctx.fillText(`+${b.points}`, b.x, b.y);
@@ -299,10 +300,10 @@
         ctx.fillStyle = "rgba(0,0,0,0.6)";
         ctx.fillRect(0, 0, W, H);
         ctx.fillStyle = "#fff";
-        ctx.font = "bold 32px sans-serif";
+        ctx.font = "bold 32px 'Munetios UI v4 Font', sans-serif";
         ctx.textAlign = "center";
         ctx.fillText("Game Over!", W / 2, H / 2 - 20);
-        ctx.font = "24px sans-serif";
+        ctx.font = "24px 'Munetios UI v4 Font', sans-serif";
         ctx.fillText(`Score: ${score}`, W / 2, H / 2 + 20);
 
         const best = parseInt(localStorage.getItem("bubblepopBest")) || 0;
@@ -322,7 +323,7 @@
       if (b) document.getElementById("bestDisplay").textContent = b;
       // Draw idle screen
       ctx.fillStyle = "rgba(255,255,255,0.1)";
-      ctx.font = "18px sans-serif";
+      ctx.font = "18px 'Munetios UI v4 Font', sans-serif";
       ctx.textAlign = "center";
       ctx.fillText("Press Start to play!", W / 2, H / 2);
     </script>

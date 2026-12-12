@@ -11,7 +11,7 @@
     />
     <style>
       body {
-        font-family: "Google Sans Flex", system-ui, sans-serif;
+        font-family: "Munetios UI v4 Font", system-ui, sans-serif;
         background: linear-gradient(135deg, #fc466b 0%, #3f5efb 100%);
         min-height: 100vh;
       }
@@ -56,6 +56,7 @@
         }
       }
     </style>
+    <link rel="stylesheet" href="games-ui-v4.css">
   </head>
   <body class="flex items-center justify-center p-4">
     <div class="liquid-glass p-8 max-w-2xl">
@@ -266,10 +267,10 @@
         ctx.fillStyle = "rgba(0,0,0,0.7)";
         ctx.fillRect(0, 0, canvas.width, canvas.height);
         ctx.fillStyle = "#fff";
-        ctx.font = "bold 36px Arial";
+        ctx.font = "bold 36px 'Munetios UI v4 Font', sans-serif";
         ctx.textAlign = "center";
         ctx.fillText("GAME OVER", canvas.width / 2, canvas.height / 2);
-        ctx.font = "20px Arial";
+        ctx.font = "20px 'Munetios UI v4 Font', sans-serif";
         ctx.fillText(
           `Final Score: ${score}`,
           canvas.width / 2,
@@ -332,7 +333,7 @@
 
       createBricks();
       ctx.fillStyle = "#fff";
-      ctx.font = "24px Arial";
+      ctx.font = "24px 'Munetios UI v4 Font', sans-serif";
       ctx.textAlign = "center";
       ctx.fillText("Press Start to Play", canvas.width / 2, canvas.height / 2);
     </script>

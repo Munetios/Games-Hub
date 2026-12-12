@@ -88,7 +88,7 @@
           ),
           linear-gradient(180deg, #09000d, #170020 55%, #070009);
 
-        font-family: "Munetios Sans", "Google Sans Flex", system-ui, sans-serif;
+        font-family: Munetios UI v4 Font, system-ui, sans-serif;
 
         font-weight: 400;
       }
@@ -1511,6 +1511,7 @@
         }
       }
     </style>
+    <link rel="stylesheet" href="games-ui-v4.css">
   </head>
 
   <body>
@@ -6375,7 +6376,7 @@
 
           ctx.fillStyle = "white";
 
-          ctx.font = '400 17px "Munetios Sans", "Google Sans Flex", sans-serif';
+          ctx.font = '400 17px Munetios UI v4 Font, sans-serif';
 
           ctx.textAlign = "center";
 
@@ -6405,7 +6406,7 @@
         function drawPopups() {
           ctx.textAlign = "center";
 
-          ctx.font = '400 20px "Munetios Sans", "Google Sans Flex", sans-serif';
+          ctx.font = '400 20px Munetios UI v4 Font, sans-serif';
 
           for (const popup of popups) {
             ctx.globalAlpha = clamp(popup.life, 0, 1);

@@ -11,7 +11,7 @@
     />
     <style>
       * {
-        font-family: "Google Sans Flex", system-ui, sans-serif;
+        font-family: "Munetios UI v4 Font", system-ui, sans-serif;
       }
       body {
         background: linear-gradient(
@@ -74,6 +74,7 @@
         }
       }
     </style>
+    <link rel="stylesheet" href="games-ui-v4.css">
   </head>
   <body>
     <div class="liquid-glass p-6 max-w-md w-full text-center">
@@ -239,7 +240,7 @@
         }
 
         // Items
-        ctx.font = "24px serif";
+        ctx.font = "24px 'Munetios UI v4 Font', sans-serif";
         ctx.textAlign = "center";
         ctx.textBaseline = "middle";
         for (let i = items.length - 1; i >= 0; i--) {
@@ -372,10 +373,10 @@
         ctx.fillStyle = "rgba(0,0,0,0.7)";
         ctx.fillRect(0, 0, W, H);
         ctx.fillStyle = "#fff";
-        ctx.font = "bold 28px sans-serif";
+        ctx.font = "bold 28px 'Munetios UI v4 Font', sans-serif";
         ctx.textAlign = "center";
         ctx.fillText("Game Over!", W / 2, H / 2 - 20);
-        ctx.font = "20px sans-serif";
+        ctx.font = "20px 'Munetios UI v4 Font', sans-serif";
         ctx.fillText(`Score: ${score}`, W / 2, H / 2 + 15);
         document.getElementById("overlay").innerHTML =
           `<button onclick="startGame()" class="bg-white/20 hover:bg-white/30 text-white font-bold py-2 px-8 rounded-xl transition mt-2">🔄 Play Again</button>`;
